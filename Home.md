@@ -35,7 +35,6 @@ Inferno is a **production-ready AI inference server** that runs entirely on your
 | Feature | Cloud AI | Inferno |
 |---------|----------|---------|
 | **Privacy** | Data sent to cloud | 100% local processing |
-| **Cost** | Per-token pricing | One-time setup cost |
 | **Performance** | Network dependent | Local hardware speed |
 | **Availability** | Internet required | Works offline |
 | **Customization** | Limited models | Any model you choose |
@@ -60,7 +59,7 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 
 ## 🌟 Success Stories
 
-> *"Inferno helped us process 10M customer support tickets privately, saving $50K/month in API costs."*
+> *"Inferno helped us process 10M customer support tickets privately while maintaining complete data control."*
 > — DevOps Engineer at TechCorp
 
 > *"The GDPR compliance was seamless since everything runs on our infrastructure."*
@@ -71,10 +70,10 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 
 ## 🤝 Community
 
-- **💬 Discord**: [Join our community](https://discord.gg/inferno) - Get help and share experiences
 - **🐛 Issues**: [Report bugs](https://github.com/ringo380/inferno/issues) - Help improve Inferno
-- **💡 Discussions**: [Feature requests](https://github.com/ringo380/inferno/discussions) - Shape the future
+- **💡 Discussions**: [Feature requests](https://github.com/ringo380/inferno/discussions) - Get help and share experiences
 - **📚 Contribute**: [[Contributing to Wiki]] - Help others learn
+- **🏢 Enterprise**: For specialized installation assistance, contact the maintainer
 
 ## 📱 What's New
 
@@ -99,7 +98,7 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 3. **Follow Tutorial**: [[Quick Start Tutorial]] - Your first AI conversation
 4. **Explore Features**: [[Usage Examples]] - Real-world use cases
 
-**Need help?** Check the [[FAQ]] or ask in our [Discord](https://discord.gg/inferno)!
+**Need help?** Check the [[FAQ]] or visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions)!
 
 ---
 

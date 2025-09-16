@@ -1,6 +1,6 @@
 # ❓ Frequently Asked Questions
 
-Common questions and answers about Inferno. Can't find what you're looking for? Ask in our [Discord](https://discord.gg/inferno)!
+Common questions and answers about Inferno. Can't find what you're looking for? Visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions)!
 
 ## 🎯 General Questions
 
@@ -11,7 +11,6 @@ Common questions and answers about Inferno. Can't find what you're looking for? 
 | Aspect | Cloud AI (OpenAI, etc.) | Inferno |
 |--------|-------------------------|---------|
 | **Privacy** | Data sent to external servers | 100% local processing |
-| **Cost** | Pay per token/request | One-time setup cost |
 | **Internet** | Required for every request | Works completely offline |
 | **Models** | Limited to provider's models | Use any model you want |
 | **Speed** | Network dependent | Local hardware speed |
@@ -390,26 +389,7 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 
 ---
 
-## 💰 Cost & Licensing
-
-### How much does Inferno cost to run?
-**One-Time Costs:**
-- **Hardware** - $500-$5000+ depending on performance needs
-- **Models** - Most are free, some commercial models require licenses
-
-**Ongoing Costs:**
-- **Electricity** - $10-50/month depending on usage
-- **Internet** - Only for downloads (optional after setup)
-
-**No recurring fees:**
-- No subscription costs
-- No per-token charges
-- No vendor lock-in
-
-**Example Monthly Costs:**
-- **Personal use** (RTX 3060): ~$15/month electricity
-- **Small business** (RTX 4080): ~$30/month electricity
-- **Enterprise** (Multiple GPUs): $100-500/month electricity
+## 💼 Licensing & Commercial Use
 
 ### What about commercial use?
 **Inferno License:** MIT/Apache 2.0 - Free for commercial use!
@@ -418,8 +398,6 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 - **Open Models** (Llama 2, Mistral, etc.) - Free commercial use
 - **Commercial Models** - May require paid licenses
 - **Custom Models** - Your own license terms
-
-**Enterprise Support:** Available through community or commercial partners
 
 ### Can I sell applications built with Inferno?
 **Yes!** The MIT/Apache 2.0 license allows:
@@ -457,18 +435,18 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 - **Improve Docs** - [[Contributing to Wiki]]
 - **Share Examples** - Post your use cases in [Discussions](https://github.com/ringo380/inferno/discussions)
 - **Write Code** - See [CONTRIBUTING.md](https://github.com/ringo380/inferno/blob/main/CONTRIBUTING.md)
-- **Help Others** - Answer questions in [Discord](https://discord.gg/inferno)
+- **Help Others** - Answer questions in [GitHub Discussions](https://github.com/ringo380/inferno/discussions)
 
 ### Where can I get help?
 **Community Resources:**
-- **Discord** - [Join our community](https://discord.gg/inferno) (fastest response)
-- **GitHub Discussions** - [Long-form questions](https://github.com/ringo380/inferno/discussions)
+- **GitHub Discussions** - [Community help and questions](https://github.com/ringo380/inferno/discussions) (fastest response)
 - **GitHub Issues** - [Bug reports](https://github.com/ringo380/inferno/issues)
 - **Wiki** - This documentation you're reading!
+- **Enterprise Support** - Contact the maintainer for specialized installation assistance
 
 **Response Times:**
-- **Discord** - Usually < 1 hour during active hours
-- **GitHub** - 1-3 days for complex issues
+- **GitHub Discussions** - Community-driven, usually within hours
+- **GitHub Issues** - 1-3 days for bug reports and technical issues
 - **Wiki** - Community maintained, always available
 
 ---
@@ -511,4 +489,4 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 
 ---
 
-*FAQ last updated for Inferno v1.0.0. Question not answered? Ask in [Discord](https://discord.gg/inferno) or [GitHub Discussions](https://github.com/ringo380/inferno/discussions)!*
+*FAQ last updated for Inferno v1.0.0. Question not answered? Visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions) for community help!*

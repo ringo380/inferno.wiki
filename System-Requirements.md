@@ -280,7 +280,7 @@ inferno benchmark --model your-model --duration 60s
 - See [[Troubleshooting]] for common problems
 
 **Hardware Questions?**
-- Join our [Discord](https://discord.gg/inferno) for hardware recommendations
+- Visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions) for hardware recommendations
 - Check [[Hardware Compatibility]] for tested configurations
 
 **Want to Upgrade?**

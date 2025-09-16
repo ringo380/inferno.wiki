@@ -1483,4 +1483,4 @@ export default function () {
 
 ---
 
-*Production Deployment Guide updated for Inferno v1.0.0. Need deployment assistance? Join our [Discord](https://discord.gg/inferno) for enterprise support!*
+*Production Deployment Guide updated for Inferno v1.0.0. Need deployment assistance? Contact the maintainer for specialized enterprise installation help!*

@@ -308,7 +308,7 @@ inferno run --model your-model --prompt "Fix this code: [paste code]"
 - **[[API Examples]]** - Integration with your applications
 
 ### Community Resources
-- **[Discord](https://discord.gg/inferno)** - Get help and share experiences
+- **[GitHub Discussions](https://github.com/ringo380/inferno/discussions)** - Get help and share experiences
 - **[GitHub Discussions](https://github.com/ringo380/inferno/discussions)** - Feature requests and technical discussions
 - **[[FAQ]]** - Common questions and answers
 
@@ -324,7 +324,7 @@ inferno run --model your-model --prompt "Fix this code: [paste code]"
 
 **Quick Questions**: Check our [[FAQ]]
 **Technical Issues**: See [[Troubleshooting]]
-**Community Help**: Join [Discord](https://discord.gg/inferno)
+**Community Help**: Visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions)
 **Bug Reports**: [GitHub Issues](https://github.com/ringo380/inferno/issues)
 
 ---
@@ -333,7 +333,7 @@ inferno run --model your-model --prompt "Fix this code: [paste code]"
 
 You're now part of a growing community of developers, researchers, and organizations using AI while maintaining privacy and control.
 
-**Share your success** on [Discord](https://discord.gg/inferno) - we love hearing about your use cases!
+**Share your success** on [GitHub Discussions](https://github.com/ringo380/inferno/discussions) - we love hearing about your use cases!
 
 ---
 

@@ -1278,4 +1278,4 @@ print(f"Selected model: {model}")
 
 ---
 
-*API Examples & Recipes updated for Inferno v1.0.0. Need help with integration? Join our [Discord](https://discord.gg/inferno) community!*
+*API Examples & Recipes updated for Inferno v1.0.0. Need help with integration? Visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions) for community help!*

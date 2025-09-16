@@ -610,7 +610,7 @@ inferno system info --gpu
 ### Get Help
 
 - **Documentation**: [[Troubleshooting]]
-- **Community**: [Discord](https://discord.gg/inferno)
+- **Community**: [GitHub Discussions](https://github.com/ringo380/inferno/discussions)
 - **Issues**: [GitHub Issues](https://github.com/ringo380/inferno/issues)
 
 ---
@@ -625,4 +625,4 @@ inferno system info --gpu
 
 ---
 
-*Installation guide updated for Inferno v1.0.0. Having issues? Check [[FAQ]] or ask in [Discord](https://discord.gg/inferno)!*
+*Installation guide updated for Inferno v1.0.0. Having issues? Check [[FAQ]] or visit [GitHub Discussions](https://github.com/ringo380/inferno/discussions)!*
