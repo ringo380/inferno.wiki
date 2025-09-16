@@ -57,23 +57,12 @@ curl -X POST http://localhost:8080/v1/chat/completions \
   }'
 ```
 
-## 🌟 Success Stories
-
-> *"Inferno helped us process 10M customer support tickets privately while maintaining complete data control."*
-> — DevOps Engineer at TechCorp
-
-> *"The GDPR compliance was seamless since everything runs on our infrastructure."*
-> — Legal Team at DataFirm
-
-> *"Switched from OpenAI to Inferno for code generation. Same quality, zero external dependencies."*
-> — Senior Developer at StartupX
-
 ## 🤝 Community
 
 - **🐛 Issues**: [Report bugs](https://github.com/ringo380/inferno/issues) - Help improve Inferno
 - **💡 Discussions**: [Feature requests](https://github.com/ringo380/inferno/discussions) - Get help and share experiences
 - **📚 Contribute**: [[Contributing to Wiki]] - Help others learn
-- **🏢 Enterprise**: For specialized installation assistance, contact the maintainer
+- **🏢 Enterprise**: For specialized installation assistance, contact maintainer for information and pricing
 
 ## 📱 What's New
 

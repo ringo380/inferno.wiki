@@ -442,7 +442,7 @@ curl -X POST http://localhost:8080/v1/chat/completions \
 - **GitHub Discussions** - [Community help and questions](https://github.com/ringo380/inferno/discussions) (fastest response)
 - **GitHub Issues** - [Bug reports](https://github.com/ringo380/inferno/issues)
 - **Wiki** - This documentation you're reading!
-- **Enterprise Support** - Contact the maintainer for specialized installation assistance
+- **Enterprise Support** - Contact maintainer for specialized installation assistance (information and pricing available)
 
 **Response Times:**
 - **GitHub Discussions** - Community-driven, usually within hours

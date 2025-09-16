@@ -1483,4 +1483,4 @@ export default function () {
 
 ---
 
-*Production Deployment Guide updated for Inferno v1.0.0. Need deployment assistance? Contact the maintainer for specialized enterprise installation help!*
+*Production Deployment Guide updated for Inferno v1.0.0. Need deployment assistance? Contact maintainer for specialized enterprise installation assistance (information and pricing available).*
